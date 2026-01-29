@@ -1,0 +1,2 @@
+# MachineLearning_MiniProject2_ClassificationAlgo_LoanApprovalDataset
+Exploring the behavior of the bunch of the Classification algorithm on the loan_approval_data and fitting the perfect fit model to predict whether loan to approve or not
